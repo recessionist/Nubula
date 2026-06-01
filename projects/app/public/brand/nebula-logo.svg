@@ -1,0 +1,24 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="30" fill="#08111F"/>
+  <circle cx="64" cy="64" r="38" fill="url(#nebulaCore)"/>
+  <path d="M23 71C31 45 52 28 78 31C99 34 113 49 114 67" stroke="url(#orbitA)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M105 56C97 83 74 100 47 95C29 92 16 78 15 61" stroke="url(#orbitB)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M47 80V48H57L73 64V48H82V80H72L56 64V80H47Z" fill="white"/>
+  <circle cx="91" cy="37" r="7" fill="#64D8FF"/>
+  <circle cx="31" cy="88" r="5" fill="#B9F6CA"/>
+  <defs>
+    <linearGradient id="nebulaCore" x1="33" y1="34" x2="97" y2="95" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#635BFF"/>
+      <stop offset="0.48" stop-color="#00B8D9"/>
+      <stop offset="1" stop-color="#36F2A0"/>
+    </linearGradient>
+    <linearGradient id="orbitA" x1="23" y1="31" x2="114" y2="71" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#36F2A0"/>
+      <stop offset="1" stop-color="#64D8FF"/>
+    </linearGradient>
+    <linearGradient id="orbitB" x1="15" y1="56" x2="105" y2="96" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#635BFF"/>
+      <stop offset="1" stop-color="#36F2A0"/>
+    </linearGradient>
+  </defs>
+</svg>

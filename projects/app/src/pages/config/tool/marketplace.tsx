@@ -603,7 +603,7 @@ const ToolkitMarketplace = ({ marketplaceUrl }: { marketplaceUrl: string }) => {
                 WebkitTextFillColor: 'transparent'
               }}
             >
-              Assets for FastGPT
+              Assets for 星云计划
             </Box>
             <Box fontSize={'45px'} fontWeight={'semibold'} color={'black'}>
               {t('app:toolkit_marketplace_title')}

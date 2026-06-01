@@ -119,16 +119,16 @@ const defaultFeConfigs: FastGPTFeConfigsType = {
   submitPluginRequestUrl: 'https://github.com/labring/fastgpt-plugin/issues',
   appTemplateCourse:
     'https://fael3z0zfze.feishu.cn/wiki/CX9wwMGyEi5TL6koiLYcg7U0nWb?fromScene=spaceOverview',
-  systemTitle: 'FastGPT',
+  systemTitle: '星云计划',
   concatMd:
-    '项目开源地址: [FastGPT GitHub](https://github.com/labring/FastGPT)\n交流群: ![](https://oss.laf.run/otnvvf-imgs/fastgpt-feishu1.png)',
+    '星云计划 AI 工作台',
   limit: {
     exportDatasetLimitMinutes: 0,
     websiteSyncLimitMinuted: 0,
     workflowParallelRunMaxConcurrency: env.WORKFLOW_PARALLEL_MAX_CONCURRENCY
   },
   scripts: [],
-  favicon: '/favicon.ico',
+  favicon: '/brand/nebula-favicon.svg',
   chineseRedirectUrl: process.env.CHINESE_IP_REDIRECT_URL || '',
   uploadFileMaxSize: Number(process.env.UPLOAD_FILE_MAX_SIZE || 1000),
   uploadFileMaxAmount: Number(process.env.UPLOAD_FILE_MAX_AMOUNT || 1000)
